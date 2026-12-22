@@ -108,6 +108,6 @@ version = "3"
 default-features = false
 features = ["image-data"]
 
-[target.'cfg(any(target_os = "linux", target_os = "windows"))'.dependencies]
+[target.'cfg(any(target_os = "linux", target_os = "freebsd", target_os = "windows"))'.dependencies]
 rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "tokio"] }
 arboard = { version = "3", default-features = false, features = ["image-data"] }
