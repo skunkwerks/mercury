@@ -57,3 +57,7 @@ openmls_rust_crypto = { path = "vendor/openmls-rust-crypto" }
 songbird = { path = "vendor/songbird" }
 # Iced software renderer fixes for partial redraws. See vendor/ICED-SOFTWARE-RENDERER-PATCHES.md.
 iced_tiny_skia = { path = "vendor/iced-tiny-skia" }
+# android-build (a build-dependency of mundy) does not compile on FreeBSD.
+# The vendored copy makes it optional so it is only built when the
+# android-build feature is enabled.
+mundy = { path = "vendor/mundy" }
